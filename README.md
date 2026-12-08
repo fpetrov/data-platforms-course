@@ -9,3 +9,5 @@
 [Практическая работа №4: Spark](homework-04/README.md)
 
 [Практическая работа №5: Prefect](homework-05/README.md)
+
+[Практическая работа №6: Cloudberry и gpfdist](homework-06/README.md)
