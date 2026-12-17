@@ -11,3 +11,5 @@
 [Практическая работа №5: Prefect](homework-05/README.md)
 
 [Практическая работа №6: Cloudberry и gpfdist](homework-06/README.md)
+
+[Практическая работа №7: дашборд NYC Taxi в Superset](homework-07/README.md)
